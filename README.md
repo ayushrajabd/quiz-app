@@ -1,12 +1,93 @@
-# React + Vite
+📚 Quiz App – Ayush Raj
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and interactive Quiz Application built using modern web technologies.
+This project allows users to attempt quizzes, view scores, and learn interactively.
 
-Currently, two official plugins are available:
+🌐 Live Demo:
+👉 https://ayush-quiz-app.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🚀 Features
 
-## Expanding the ESLint configuration
+🎯 Multiple-choice quiz questions
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+⏳ Timer-based questions (if included)
+
+📊 Score calculation
+
+🔄 Restart quiz option
+
+📱 Fully responsive UI
+
+⚡ Fast deployment via Vercel
+
+🛠 Tech Stack
+
+HTML
+
+CSS
+
+JavaScript
+
+(If React, update this to React + Vite or React + CRA)
+
+📂 Project Structure
+quiz-app/
+│── index.html
+│── style.css
+│── script.js
+│── assets/   (images, icons)
+│── questions.js (if used)
+
+⚙️ Installation & Setup (Local Development)
+1. Clone the repository
+git clone https://github.com/ayushrajabd/quiz-app.git
+cd quiz-app
+
+2. Open the project
+
+Just open index.html in your browser,
+OR use a live server:
+
+npx serve
+
+
+or VS Code "Live Server" extension.
+
+🚀 Deployment (Vercel)
+
+This project is deployed on Vercel.
+
+Steps:
+
+Push code to GitHub
+
+Visit https://vercel.com
+
+Import repo → Select quiz-app
+
+Deploy with default settings
+
+Get live link instantly
+
+📸 Screenshots
+
+(Add screenshots here)
+
+/screenshots/home.png
+/screenshots/question.png
+/screenshots/result.png
+
+🙌 Author
+
+Ayush Raj
+B.Tech Student, IIIT Bhopal
+Passionate about web development & solving real-world problems.
+
+⭐ Contribute
+
+Pull requests are welcome!
+If you have suggestions, feel free to open an issue.
+
+📄 License
+
+This project is open-source and available under MIT License.
